@@ -49,3 +49,10 @@ can follow.
 
 ---
 
+## By the numbers
+
+<!-- STATS:START -->
+<!-- STATS:END -->
+
+---
+

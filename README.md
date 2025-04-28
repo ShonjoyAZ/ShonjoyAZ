@@ -56,3 +56,20 @@ can follow.
 
 ---
 
+## GitHub
+
+<p align="center">
+  <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ShonjoyAZ&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight">
+  <img height="160" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShonjoyAZ&layout=compact&hide_border=true&langs_count=8&theme=tokyonight">
+</p>
+
+<p align="center">
+  <img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=ShonjoyAZ&hide_border=true&theme=tokyonight">
+</p>
+
+<p align="center">
+  <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ShonjoyAZ&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=c0caf5&area=true&hide_border=true">
+</p>
+
+---
+

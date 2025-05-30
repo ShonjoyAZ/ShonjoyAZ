@@ -73,3 +73,20 @@ can follow.
 
 ---
 
+## How I work
+
+```
+small scope  →  working code  →  tests  →  a README someone can follow  →  ship
+```
+
+I would rather finish three tiny tools than plan one enormous one. Every repo here runs
+with the standard library or a single runtime, and every one of them has a test command
+in the README.
+
+---
+
+<p align="center">
+  <a href="https://github.com/ShonjoyAZ?tab=repositories">All repositories</a> ·
+  <a href="https://github.com/ShonjoyAZ?tab=followers">Follow</a> ·
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ShonjoyAZ&style=flat-square&color=70a5fd">
+</p>

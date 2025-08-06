@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Shonjoy, backend and tooling engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f8fa"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2f8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#70a5fd"/>
+      <stop offset="50%" stop-color="#9d7cd8"/>
+      <stop offset="100%" stop-color="#4fd6be"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g opacity="0.35" stroke="#70a5fd" stroke-width="1">
+    <path d="M0 60h1200M0 120h1200M0 180h1200M0 240h1200"/>
+    <path d="M60 0v300M180 0v300M300 0v300M420 0v300M540 0v300M660 0v300M780 0v300M900 0v300M1020 0v300M1140 0v300"/>
+  </g>
+  <rect x="0" y="0" width="8" height="300" fill="url(#accent)"/>
+  <text x="72" y="128" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="700" fill="#1f2328">Shonjoy</text>
+  <text x="74" y="176" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#57606a">backend · command line tooling · data</text>
+  <rect x="74" y="206" width="132" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="74" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#70a5fd">python</text>
+  <text x="160" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#57606a">·</text>
+  <text x="180" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#9d7cd8">javascript</text>
+  <text x="310" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#57606a">·</text>
+  <text x="330" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#4fd6be">sqlite</text>
+  <text x="418" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#57606a">·</text>
+  <text x="438" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#3b4252">git</text>
+  <text x="482" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#57606a">·</text>
+  <text x="502" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#e0af68">linux</text>
+</svg>

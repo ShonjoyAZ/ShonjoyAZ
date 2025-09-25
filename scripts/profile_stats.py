@@ -30,3 +30,7 @@ END = "<!-- STATS:END -->"
 TIMEOUT = 10
 
 
+class ApiError(RuntimeError):
+    """Raised when the GitHub API cannot be queried."""
+
+

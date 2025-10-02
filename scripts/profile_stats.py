@@ -34,3 +34,21 @@ class ApiError(RuntimeError):
     """Raised when the GitHub API cannot be queried."""
 
 
+@dataclass(frozen=True)
+class Snapshot:
+    login: str
+    public_repos: int
+    followers: int
+    following: int
+    stars: int
+    languages: tuple[tuple[str, int], ...]
+
+    def as_row(self) -> str:
+        return (
+            f"| Repositories | Followers | Stars earned | Languages used |\n"
+            f"| :---: | :---: | :---: | :---: |\n"
+            f"| **{self.public_repos}** | **{self.followers}** | **{self.stars}** | "
+            f"**{len(self.languages)}** |\n"
+        )
+
+

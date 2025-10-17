@@ -67,3 +67,31 @@ def fetch(url: str) -> object:
         raise ApiError(f"cannot read {url}: {exc}") from exc
 
 
+def collect(user: str = USER, fetch=fetch) -> Snapshot:
+    """Build a snapshot from the API. ``fetch`` is injectable for tests."""
+    profile = fetch(f"{API}/users/{user}")
+    if not isinstance(profile, dict):
+        raise ApiError("unexpected profile payload")
+    repos = fetch(f"{API}/users/{user}/repos?per_page=100&sort=updated")
+    if not isinstance(repos, list):
+        repos = []
+    counts: dict[str, int] = {}
+    stars = 0
+    for repo in repos:
+        if not isinstance(repo, dict) or repo.get("fork"):
+            continue
+        stars += int(repo.get("stargazers_count", 0) or 0)
+        language = repo.get("language")
+        if language:
+            counts[language] = counts.get(language, 0) + 1
+    languages = tuple(sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])))
+    return Snapshot(
+        login=str(profile.get("login", user)),
+        public_repos=int(profile.get("public_repos", 0)),
+        followers=int(profile.get("followers", 0)),
+        following=int(profile.get("following", 0)),
+        stars=stars,
+        languages=languages,
+    )
+
+

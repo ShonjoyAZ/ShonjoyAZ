@@ -52,3 +52,18 @@ class Snapshot:
         )
 
 
+def fetch(url: str) -> object:
+    request = urllib.request.Request(
+        url,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "User-Agent": f"{USER}-profile-readme",
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+            return json.loads(response.read().decode("utf-8"))
+    except (urllib.error.URLError, TimeoutError, ValueError) as exc:
+        raise ApiError(f"cannot read {url}: {exc}") from exc
+
+

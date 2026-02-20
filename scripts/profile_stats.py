@@ -95,3 +95,14 @@ def collect(user: str = USER, fetch=fetch) -> Snapshot:
     )
 
 
+def render(snapshot: Snapshot) -> str:
+    top = " · ".join(f"`{name}`" for name, _ in snapshot.languages[:6]) or "_collecting data_"
+    return (
+        f"{START}\n"
+        f"{snapshot.as_row()}\n"
+        f"<sub>Most used: {top} — updated automatically by "
+        f"[`scripts/profile_stats.py`](scripts/profile_stats.py)</sub>\n"
+        f"{END}"
+    )
+
+

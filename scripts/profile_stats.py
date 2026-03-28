@@ -106,3 +106,16 @@ def render(snapshot: Snapshot) -> str:
     )
 
 
+def update(readme: Path, block: str) -> bool:
+    """Replace the marked region. Returns True when the file changed."""
+    text = readme.read_text(encoding="utf-8")
+    if START not in text or END not in text:
+        raise LookupError("stats markers not found in README.md")
+    pattern = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
+    updated = pattern.sub(lambda _: block, text)
+    if updated == text:
+        return False
+    readme.write_text(updated, encoding="utf-8")
+    return True
+
+

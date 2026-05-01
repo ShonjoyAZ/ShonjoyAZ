@@ -119,3 +119,29 @@ def update(readme: Path, block: str) -> bool:
     return True
 
 
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--readme", type=Path, default=Path("README.md"))
+    parser.add_argument("--dry-run", action="store_true", help="print the block, write nothing")
+    args = parser.parse_args(argv)
+
+    try:
+        snapshot = collect()
+    except ApiError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+
+    block = render(snapshot)
+    if args.dry_run:
+        print(block)
+        return 0
+
+    try:
+        changed = update(args.readme, block)
+    except (LookupError, FileNotFoundError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+    print("README updated" if changed else "README already current")
+    return 0
+
+

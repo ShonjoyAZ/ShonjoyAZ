@@ -18,3 +18,9 @@ REPOS = [
 ]
 
 
+def fake_fetch(payloads):
+    def _fetch(url):
+        return payloads["repos"] if url.endswith("/repos?per_page=100&sort=updated") else payloads["profile"]
+    return _fetch
+
+

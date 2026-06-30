@@ -24,3 +24,26 @@ def fake_fetch(payloads):
     return _fetch
 
 
+class CollectTests(unittest.TestCase):
+    def test_counts_stars_and_skips_forks(self):
+        snapshot = ps.collect("ShonjoyAZ", fake_fetch({"profile": PROFILE, "repos": REPOS}))
+        self.assertEqual(snapshot.public_repos, 12)
+        self.assertEqual(snapshot.followers, 7)
+        self.assertEqual(snapshot.stars, 9)  # 5 + 3 + 1, the forked repo's 99 are excluded
+
+    def test_languages_sorted_by_frequency(self):
+        snapshot = ps.collect("ShonjoyAZ", fake_fetch({"profile": PROFILE, "repos": REPOS}))
+        self.assertEqual(snapshot.languages[0], ("Python", 2))
+        self.assertIn(("JavaScript", 1), snapshot.languages)
+        self.assertNotIn("Go", [name for name, _ in snapshot.languages])
+
+    def test_empty_repo_list_is_safe(self):
+        snapshot = ps.collect("ShonjoyAZ", fake_fetch({"profile": PROFILE, "repos": []}))
+        self.assertEqual(snapshot.stars, 0)
+        self.assertEqual(snapshot.languages, ())
+
+    def test_bad_payload_raises(self):
+        with self.assertRaises(ps.ApiError):
+            ps.collect("ShonjoyAZ", lambda url: ["not", "a", "dict"])
+
+

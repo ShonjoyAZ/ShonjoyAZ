@@ -47,3 +47,19 @@ class CollectTests(unittest.TestCase):
             ps.collect("ShonjoyAZ", lambda url: ["not", "a", "dict"])
 
 
+class RenderTests(unittest.TestCase):
+    def setUp(self):
+        self.snapshot = ps.collect("ShonjoyAZ", fake_fetch({"profile": PROFILE, "repos": REPOS}))
+
+    def test_block_is_marked(self):
+        block = ps.render(self.snapshot)
+        self.assertTrue(block.startswith(ps.START))
+        self.assertTrue(block.endswith(ps.END))
+
+    def test_block_contains_real_numbers(self):
+        block = ps.render(self.snapshot)
+        self.assertIn("**12**", block)
+        self.assertIn("**7**", block)
+        self.assertIn("`Python`", block)
+
+

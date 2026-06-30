@@ -63,3 +63,31 @@ class RenderTests(unittest.TestCase):
         self.assertIn("`Python`", block)
 
 
+class UpdateTests(unittest.TestCase):
+    def test_replaces_only_the_marked_region(self):
+        with TemporaryDirectory() as tmp:
+            readme = Path(tmp) / "README.md"
+            readme.write_text(f"# hi\n\n{ps.START}\nold\n{ps.END}\n\ntail kept\n", encoding="utf-8")
+            block = ps.render(ps.collect("ShonjoyAZ", fake_fetch({"profile": PROFILE, "repos": REPOS})))
+            self.assertTrue(ps.update(readme, block))
+            text = readme.read_text(encoding="utf-8")
+            self.assertIn("**12**", text)
+            self.assertNotIn("old", text)
+            self.assertTrue(text.endswith("tail kept\n"))
+
+    def test_second_run_is_a_noop(self):
+        with TemporaryDirectory() as tmp:
+            readme = Path(tmp) / "README.md"
+            readme.write_text(f"# hi\n\n{ps.START}\n{ps.END}\n", encoding="utf-8")
+            block = ps.render(ps.collect("ShonjoyAZ", fake_fetch({"profile": PROFILE, "repos": REPOS})))
+            self.assertTrue(ps.update(readme, block))
+            self.assertFalse(ps.update(readme, block))
+
+    def test_missing_markers_raise(self):
+        with TemporaryDirectory() as tmp:
+            readme = Path(tmp) / "README.md"
+            readme.write_text("# nothing here\n", encoding="utf-8")
+            with self.assertRaises(LookupError):
+                ps.update(readme, "x")
+
+

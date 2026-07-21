@@ -91,3 +91,5 @@ class UpdateTests(unittest.TestCase):
                 ps.update(readme, "x")
 
 
+if __name__ == "__main__":
+    unittest.main()

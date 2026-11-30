@@ -82,7 +82,7 @@ RFID, fleet telemetry and machine vision, all offline-first and standard library
 <!-- STATS:START -->
 | Repositories | Followers | Stars earned | Languages used |
 | :---: | :---: | :---: | :---: |
-| **14** | **0** | **0** | **4** |
+| **20** | **0** | **0** | **4** |
 
 <sub>Most used: `Python` · `CSS` · `JavaScript` · `Shell` - updated automatically by [`scripts/profile_stats.py`](scripts/profile_stats.py)</sub>
 <!-- STATS:END -->

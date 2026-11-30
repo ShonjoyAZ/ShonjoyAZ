@@ -19,6 +19,7 @@ up the habit of changing one variable at a time and writing down what happened.
 🌐 See the long version at **[shonjoyaz.github.io/portfolio-site](https://shonjoyaz.github.io/portfolio-site/)**
 
 - 🔧 Day to day: field deployments, device fleets, GNSS corrections, and the scripts that make rollouts repeatable
+- 🛠️ Most of what I publish here is field tooling: NMEA and RTCM analysers, RFID read pipelines, haul-cycle reporting, camera health checks
 - 🏷️ Background: RFID system design, site surveys, Impinj platforms
 - 🌱 Currently sharpening: Python tooling for logs and data, and a long-running algorithms practice
 - 📜 Certified: MSHA training, Impinj Platform Certification, Impinj advanced use case (shipment verification), Cognex DATAMAN 150/260 install & deployment
@@ -28,7 +29,23 @@ up the habit of changing one variable at a time and writing down what happened.
 
 ---
 
-## What I maintain here
+## Field projects
+
+Tools I wrote because the vendor platforms never shipped the view I needed. GNSS,
+RFID, fleet telemetry and machine vision, all offline-first and standard library only.
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **[nmea-toolkit](https://github.com/ShonjoyAZ/nmea-toolkit)** | Audit a GNSS receiver log: NMEA parsing, DOP to accuracy, fix quality scoring, tracks and a 0-100 position score | `Python` `GNSS` |
+| **[rtk-log](https://github.com/ShonjoyAZ/rtk-log)** | Audit an RTK correction stream: RTCM3 framing and CRC-24Q, message mix, gaps, constellation coverage, and alerts when the base station coordinates go missing | `Python` `RTK` |
+| **[tagstream](https://github.com/ShonjoyAZ/tagstream)** | RFID reader data: decode SGTIN and SSCC EPCs, de-duplicate flapping reads, and measure inventory accuracy against an expected list | `Python` `RFID` |
+| **[fleet-health](https://github.com/ShonjoyAZ/fleet-health)** | Health-check a fleet of Linux and Windows field devices from an inventory plus telemetry snapshots, before anyone drives to site | `Python` `Linux` |
+| **[haul-cycle](https://github.com/ShonjoyAZ/haul-cycle)** | Turn haul-truck telemetry into cycle times, queue time and utilisation, with per-truck comparison and outlier detection | `Python` `Mining` |
+| **[camwatch](https://github.com/ShonjoyAZ/camwatch)** | Read machine-vision logs and report camera stream health: frame rate, jitter, drops, exposure clipping and reconnect churn | `Python` `Vision` |
+
+---
+
+## Tooling and practice
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |

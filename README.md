@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="Shonjoy Chatterjee — software application engineer" src="./assets/banner-light.svg" width="100%">
+  <img alt="Shonjoy Chatterjee - software application engineer" src="./assets/banner-light.svg" width="100%">
 </picture>
 
 ### Hi, I'm Shonjoy 👋
 
 I'm a **Software Application Engineer at Komatsu** in Tucson, Arizona. I manage and
 optimize the deployment of **fleet management, machine vision and high-precision GPS**
-software on **Linux IoT devices** and **Windows VMs** at mining operations — and I do the
+software on **Linux IoT devices** and **Windows VMs** at mining operations - and I do the
 customer-facing half of that job too: demos, technical content, and getting people
 comfortable with a platform that has a lot of moving parts.
 
@@ -24,7 +24,7 @@ up the habit of changing one variable at a time and writing down what happened.
 - 📜 Certified: MSHA training, Impinj Platform Certification, Impinj advanced use case (shipment verification), Cognex DATAMAN 150/260 install & deployment
 - 📍 Tucson, Arizona
 
-> Everything public here is my own side work and practice — not employer code.
+> Everything public here is my own side work and practice - not employer code.
 
 ---
 
@@ -32,16 +32,16 @@ up the habit of changing one variable at a time and writing down what happened.
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[logtail](https://github.com/ShonjoyAZ/logtail)** | Streams and summarises JSON or plain-text logs live — useful when you are chasing a device issue at 2am | `Python` `CLI` |
+| **[logtail](https://github.com/ShonjoyAZ/logtail)** | Streams and summarises JSON or plain-text logs live - useful when you are chasing a device issue at 2am | `Python` `CLI` |
 | **[csv-insight](https://github.com/ShonjoyAZ/csv-insight)** | Profiles any CSV from the terminal: schema, nulls, distributions, correlations, quality score | `Python` `CLI` |
-| **[schemadiff](https://github.com/ShonjoyAZ/schemadiff)** | Compares two schemas — CSV, JSONL or SQL DDL — and suggests a migration for every difference | `Python` `CLI` |
+| **[schemadiff](https://github.com/ShonjoyAZ/schemadiff)** | Compares two schemas - CSV, JSONL or SQL DDL - and suggests a migration for every difference | `Python` `CLI` |
 | **[repo-stats](https://github.com/ShonjoyAZ/repo-stats)** | Terminal report for any git repository: churn, authors, streaks, activity charts | `Python` `Git` |
-| **[taskapi](https://github.com/ShonjoyAZ/taskapi)** | REST API with file persistence, rate limiting and an OpenAPI spec — no runtime dependencies | `Node.js` |
+| **[taskapi](https://github.com/ShonjoyAZ/taskapi)** | REST API with file persistence, rate limiting and an OpenAPI spec - no runtime dependencies | `Node.js` |
 | **[notebox](https://github.com/ShonjoyAZ/notebox)** | Local-first markdown notes with SQLite FTS5 search and a read-only web viewer | `Python` `SQLite` |
 | **[dsa-journal](https://github.com/ShonjoyAZ/dsa-journal)** | 120+ documented data structure and algorithm implementations, each self-tested | `Python` |
-| **[ml-notes](https://github.com/ShonjoyAZ/ml-notes)** | Machine learning from scratch — notebooks plus a tested implementation library | `Python` `Jupyter` |
+| **[ml-notes](https://github.com/ShonjoyAZ/ml-notes)** | Machine learning from scratch - notebooks plus a tested implementation library | `Python` `Jupyter` |
 | **[py-toolbox](https://github.com/ShonjoyAZ/py-toolbox)** | Dependency-free helpers for strings, dates, files and sequences | `Python` |
-| **[dotfiles](https://github.com/ShonjoyAZ/dotfiles)** | My Linux setup — bash, zsh, git, vim, tmux — one install command | `Shell` |
+| **[dotfiles](https://github.com/ShonjoyAZ/dotfiles)** | My Linux setup - bash, zsh, git, vim, tmux - one install command | `Shell` |
 
 ---
 
@@ -67,7 +67,7 @@ up the habit of changing one variable at a time and writing down what happened.
 | :---: | :---: | :---: | :---: |
 | **14** | **0** | **0** | **4** |
 
-<sub>Most used: `Python` · `CSS` · `JavaScript` · `Shell` — updated automatically by [`scripts/profile_stats.py`](scripts/profile_stats.py)</sub>
+<sub>Most used: `Python` · `CSS` · `JavaScript` · `Shell` - updated automatically by [`scripts/profile_stats.py`](scripts/profile_stats.py)</sub>
 <!-- STATS:END -->
 
 ---

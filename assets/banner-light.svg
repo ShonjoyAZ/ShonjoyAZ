@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Shonjoy, backend and tooling engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Shonjoy Chatterjee, software application engineer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#f6f8fa"/>
@@ -17,16 +17,18 @@
     <path d="M60 0v300M180 0v300M300 0v300M420 0v300M540 0v300M660 0v300M780 0v300M900 0v300M1020 0v300M1140 0v300"/>
   </g>
   <rect x="0" y="0" width="8" height="300" fill="url(#accent)"/>
-  <text x="72" y="128" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="700" fill="#1f2328">Shonjoy</text>
-  <text x="74" y="176" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#57606a">backend · command line tooling · data</text>
-  <rect x="74" y="206" width="132" height="3" rx="1.5" fill="url(#accent)"/>
-  <text x="74" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#70a5fd">python</text>
-  <text x="160" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#57606a">·</text>
-  <text x="180" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#9d7cd8">javascript</text>
-  <text x="310" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#57606a">·</text>
-  <text x="330" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#4fd6be">sqlite</text>
-  <text x="418" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#57606a">·</text>
-  <text x="438" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#3b4252">git</text>
-  <text x="482" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#57606a">·</text>
-  <text x="502" y="248" font-family="'SFMono-Regular',Consolas,monospace" font-size="19" fill="#e0af68">linux</text>
+  <text x="72" y="122" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#1f2328">Shonjoy Chatterjee</text>
+  <text x="74" y="166" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" fill="#57606a">software application engineer &#183; industrial IoT &#183; GNSS</text>
+  <rect x="74" y="194" width="132" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="74" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#0969da">python</text>
+  <text x="152" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#57606a">&#183;</text>
+  <text x="172" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#0f766e">linux</text>
+  <text x="240" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#57606a">&#183;</text>
+  <text x="260" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#0f766e">linux IoT</text>
+  <text x="352" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#57606a">&#183;</text>
+  <text x="372" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#3b4252">windows VMs</text>
+  <text x="492" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#57606a">&#183;</text>
+  <text x="512" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#9a6700">gnss</text>
+  <text x="572" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#57606a">&#183;</text>
+  <text x="592" y="238" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#8250df">rfid</text>
 </svg>

@@ -1,34 +1,45 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="Shonjoy — backend and tooling engineer" src="./assets/banner-light.svg" width="100%">
+  <img alt="Shonjoy Chatterjee — software application engineer" src="./assets/banner-light.svg" width="100%">
 </picture>
 
 ### Hi, I'm Shonjoy 👋
 
-I build small, sharp tools — mostly Python and JavaScript, mostly command line, mostly
-solving annoyances I ran into myself. I care about software that stays readable after the
-first week: no unnecessary dependencies, tests that actually run, and READMEs a stranger
-can follow.
+I'm a **Software Application Engineer at Komatsu** in Tucson, Arizona. I manage and
+optimize the deployment of **fleet management, machine vision and high-precision GPS**
+software on **Linux IoT devices** and **Windows VMs** at mining operations — and I do the
+customer-facing half of that job too: demos, technical content, and getting people
+comfortable with a platform that has a lot of moving parts.
+
+Before Komatsu I spent almost four years at **Smart Label Solutions**, designing and
+deploying **RFID systems** for retail, manufacturing and distribution sites around the
+country. I studied **neuroscience** at the University of Arizona, which is where I picked
+up the habit of changing one variable at a time and writing down what happened.
 
 🌐 See the long version at **[shonjoyaz.github.io/portfolio-site](https://shonjoyaz.github.io/portfolio-site/)**
 
-- 🔭 Currently building **[taskapi](https://github.com/ShonjoyAZ/taskapi)** — a zero-dependency REST API in Node
-- 🌱 Working through **[dsa-journal](https://github.com/ShonjoyAZ/dsa-journal)** — algorithms written from scratch, 120+ of them
-- 💬 Ask me about Python, SQLite full-text search, or git internals
-- ⚡ Fun fact: my dotfiles repo has more branches than most of my projects
+- 🔧 Day to day: field deployments, device fleets, GNSS corrections, and the scripts that make rollouts repeatable
+- 🏷️ Background: RFID system design, site surveys, Impinj platforms
+- 🌱 Currently sharpening: Python tooling for logs and data, and a long-running algorithms practice
+- 📜 Certified: MSHA training, Impinj Platform Certification
+- 📍 Tucson, Arizona
+
+> Everything public here is my own side work and practice — not employer code.
 
 ---
 
-## Featured work
+## What I maintain here
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[taskapi](https://github.com/ShonjoyAZ/taskapi)** | REST API with file persistence, rate limiting and an OpenAPI spec — no runtime dependencies | `Node.js` `HTTP` |
+| **[logtail](https://github.com/ShonjoyAZ/logtail)** | Streams and summarises JSON or plain-text logs live — useful when you are chasing a device issue at 2am | `Python` `CLI` |
 | **[csv-insight](https://github.com/ShonjoyAZ/csv-insight)** | Profiles any CSV from the terminal: schema, nulls, distributions, correlations, quality score | `Python` `CLI` |
-| **[ml-notes](https://github.com/ShonjoyAZ/ml-notes)** | Machine learning from scratch — notebooks plus a tested implementation library | `Python` `Jupyter` |
-| **[dsa-journal](https://github.com/ShonjoyAZ/dsa-journal)** | 120+ documented data structure and algorithm implementations, each self-tested | `Python` |
-| **[notebox](https://github.com/ShonjoyAZ/notebox)** | Local-first markdown notes with SQLite FTS5 search and a read-only web viewer | `Python` `SQLite` |
+| **[schemadiff](https://github.com/ShonjoyAZ/schemadiff)** | Compares two schemas — CSV, JSONL or SQL DDL — and suggests a migration for every difference | `Python` `CLI` |
 | **[repo-stats](https://github.com/ShonjoyAZ/repo-stats)** | Terminal report for any git repository: churn, authors, streaks, activity charts | `Python` `Git` |
+| **[taskapi](https://github.com/ShonjoyAZ/taskapi)** | REST API with file persistence, rate limiting and an OpenAPI spec — no runtime dependencies | `Node.js` |
+| **[notebox](https://github.com/ShonjoyAZ/notebox)** | Local-first markdown notes with SQLite FTS5 search and a read-only web viewer | `Python` `SQLite` |
+| **[dsa-journal](https://github.com/ShonjoyAZ/dsa-journal)** | 120+ documented data structure and algorithm implementations, each self-tested | `Python` |
+| **[ml-notes](https://github.com/ShonjoyAZ/ml-notes)** | Machine learning from scratch — notebooks plus a tested implementation library | `Python` `Jupyter` |
 | **[py-toolbox](https://github.com/ShonjoyAZ/py-toolbox)** | Dependency-free helpers for strings, dates, files and sequences | `Python` |
 | **[dotfiles](https://github.com/ShonjoyAZ/dotfiles)** | My Linux setup — bash, zsh, git, vim, tmux — one install command | `Shell` |
 
@@ -40,12 +51,12 @@ can follow.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows%20VMs-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GPS](https://img.shields.io/badge/GPS%2FGNSS-4B8BBE?style=flat-square&logo=googlemaps&logoColor=white)
+![RFID](https://img.shields.io/badge/RFID-8A4B08?style=flat-square&logo=nfc&logoColor=white)
 
 ---
 
@@ -76,17 +87,19 @@ can follow.
 ## How I work
 
 ```
-small scope  →  working code  →  tests  →  a README someone can follow  →  ship
+site survey  →  deploy  →  verify on the device  →  document it  →  hand it over
 ```
 
-I would rather finish three tiny tools than plan one enormous one. Every repo here runs
-with the standard library or a single runtime, and every one of them has a test command
-in the README.
+Field engineering teaches you that "it works on my machine" is not a useful sentence.
+What matters is whether the thing still works when it is bolted to a truck, on a network
+nobody controls, three hours from the nearest coffee. I bring that same standard to my own
+repos: runnable with the standard library, a test command in every README, and no
+dependency you cannot explain.
 
 ---
 
 <p align="center">
   <a href="https://github.com/ShonjoyAZ?tab=repositories">All repositories</a> ·
-  <a href="https://github.com/ShonjoyAZ?tab=followers">Follow</a> ·
+  <a href="https://shonjoyaz.github.io/portfolio-site/">Portfolio</a> ·
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ShonjoyAZ&style=flat-square&color=70a5fd">
 </p>

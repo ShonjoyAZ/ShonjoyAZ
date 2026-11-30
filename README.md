@@ -21,7 +21,7 @@ up the habit of changing one variable at a time and writing down what happened.
 - 🔧 Day to day: field deployments, device fleets, GNSS corrections, and the scripts that make rollouts repeatable
 - 🏷️ Background: RFID system design, site surveys, Impinj platforms
 - 🌱 Currently sharpening: Python tooling for logs and data, and a long-running algorithms practice
-- 📜 Certified: MSHA training, Impinj Platform Certification
+- 📜 Certified: MSHA training, Impinj Platform Certification, Impinj advanced use case (shipment verification), Cognex DATAMAN 150/260 install & deployment
 - 📍 Tucson, Arizona
 
 > Everything public here is my own side work and practice — not employer code.

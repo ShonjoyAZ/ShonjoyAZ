@@ -63,6 +63,11 @@ up the habit of changing one variable at a time and writing down what happened.
 ## By the numbers
 
 <!-- STATS:START -->
+| Repositories | Followers | Stars earned | Languages used |
+| :---: | :---: | :---: | :---: |
+| **14** | **0** | **0** | **4** |
+
+<sub>Most used: `Python` · `CSS` · `JavaScript` · `Shell` — updated automatically by [`scripts/profile_stats.py`](scripts/profile_stats.py)</sub>
 <!-- STATS:END -->
 
 ---
